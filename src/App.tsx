@@ -19,19 +19,19 @@ function App() {
     <main className="min-h-screen bg-ivory-50">
       <Hero />
       <WeddingDetails />
-      <Timeline />
+      {/* <Timeline /> */}
       {/* <WideBackdrop1 /> */}
-      <StoryGallery />
-      <TamilTypography />
-      <CoupleGallery />
-      <TamilQuote />
-      <WideBackdrop2 />
-      <FinalGallery />
+      {/* <StoryGallery /> */}
+      {/* <TamilTypography /> */}
+      {/* <CoupleGallery /> */}
+      {/* <TamilQuote /> */}
+      {/* <WideBackdrop2 /> */}
+      {/* <FinalGallery /> */}
       <FamilyBlessings />
       <Countdown />
       <VenueRSVP />
       <Closing />
-      <Footer />
+      {/* <Footer /> */}
     </main>
   );
 }

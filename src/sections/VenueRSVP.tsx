@@ -1,7 +1,7 @@
 import { ScrollReveal } from '@/components/ScrollReveal';
 import { TempleArch, KolamMandala, OrnamentalDivider } from '@/components/Ornaments';
 import { WEDDING } from '@/data/images';
-import { MapPin, MessageCircle, CalendarCheck, Navigation } from 'lucide-react';
+import { MapPin, MessageCircle, CalendarCheck, Navigation, Shirt } from 'lucide-react';
 
 export function VenueRSVP() {
   return (
@@ -95,38 +95,41 @@ export function VenueRSVP() {
                   {WEDDING.rsvpDeadline}
                 </p>
 
-                <a
-                  href={WEDDING.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex items-center justify-center gap-2 w-full bg-gold-600 hover:bg-gold-500 text-ivory-50 font-sans text-xs tracking-wide-luxe uppercase px-6 py-4 rounded-sm transition-all duration-300"
-                >
-                  <MessageCircle className="w-4 h-4" />
-                  RSVP via WhatsApp
-                </a>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <a
+                    href={WEDDING.groomWhatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-center justify-center gap-2 w-full bg-gold-600 hover:bg-gold-500 text-ivory-50 font-sans text-xs tracking-wide-luxe uppercase px-4 py-4 rounded-sm transition-all duration-300"
+                  >
+                    <MessageCircle className="h-4 w-4 shrink-0" />
+                    Karthi - மணமகன்
+                  </a>
+                  <a
+                    href={WEDDING.brideWhatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-center justify-center gap-2 w-full bg-maroon-800 hover:bg-maroon-700 text-ivory-50 font-sans text-xs tracking-wide-luxe uppercase px-4 py-4 rounded-sm transition-all duration-300"
+                  >
+                    <MessageCircle className="h-4 w-4 shrink-0" />
+                    Varuna - వధువు
+                  </a>
+                </div>
               </div>
 
-              {/* WhatsApp quick contact */}
+              {/* Dress code */}
               <div className="bg-maroon-800 rounded-sm p-6 border border-gold-600/15 flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full border border-gold-400/30 flex items-center justify-center flex-shrink-0">
-                  <MessageCircle className="w-5 h-5 text-gold-400" />
-                </div>
+                {/* <div className="w-12 h-12 rounded-full border border-gold-400/30 flex items-center justify-center flex-shrink-0">
+                  <Shirt className="w-5 h-5 text-gold-400" />
+                </div> */}
                 <div className="flex-1">
                   <p className="font-sans text-[10px] tracking-luxe text-gold-400 uppercase mb-1">
-                    Questions?
+                    Dress Code
                   </p>
                   <p className="font-serif text-sm text-ivory-100">
-                    Message us on WhatsApp for any queries about the ceremony
+                    SOUTH INDIAN TRADITIONAL
                   </p>
                 </div>
-                <a
-                  href={WEDDING.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex-shrink-0 text-gold-400 hover:text-gold-300 transition-colors"
-                >
-                  <Navigation className="w-5 h-5" />
-                </a>
               </div>
             </div>
           </ScrollReveal>

@@ -20,10 +20,11 @@ export const WEDDING = {
   time: '10:00 AM',
   dateTime: '2027-02-11T10:00:00+05:30',
   venue: 'Varadharaja Perumal Temple',
-  venueAddress: 'Kanchipuram',
+  venueAddress: 'காஞ்சிபுரம்',
   mapUrl: 'https://maps.app.goo.gl/8k8MDVkq4GhZKq1C6',
   mapEmbedUrl: 'https://www.google.com/maps?q=RP9F%2BPWJ%20West%20Mada%20Street%2C%20Sannidhi%20St%2C%20Kanchipuram%2C%20Tamil%20Nadu%20631501&output=embed',
-  whatsappUrl: 'https://wa.me/919791192672?text=We%20are%20delighted%20to%20attend%20Karthi%20%26%20Varuna%27s%20wedding!',
+  groomWhatsappUrl: 'https://wa.me/919791192672?text=We%20are%20delighted%20to%20attend%20Karthi%20%26%20Varuna%27s%20wedding!',
+  brideWhatsappUrl: 'https://wa.me/919840789912?text=We%20are%20delighted%20to%20attend%20Karthi%20%26%20Varuna%27s%20wedding!',
   rsvpDeadline: 'January 30, 2027',
 };
 
@@ -43,12 +44,10 @@ export const BLESSINGS = [
       'Sankaranarayanan & Hemamalini Sankaranarayanan',
       'Hariharan & Chandrika Hariharan',
     ],
-    tamil: 'வாழ்த்துக்கள்',
   },
   {
     relation: 'Parents of the Bride',
     names: ['Ramachandran & Vijaya Sujatha'],
-    tamil: 'ஆசீர்வாதம்',
   },
 ];
 

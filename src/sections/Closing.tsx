@@ -1,23 +1,17 @@
-import { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
 import { IMAGES, WEDDING } from '@/data/images';
 import { ScrollReveal } from '@/components/ScrollReveal';
 import { OrnateFrame, TempleArch, MangoLeafChain, JasmineVine } from '@/components/Ornaments';
+import { Kalyanam } from '@/sections/Kalyanam';
 
 export function Closing() {
-  const ref = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 1.15]);
-  const y = useTransform(scrollYProgress, [0, 1], ['10%', '-10%']);
-
   return (
-    <section ref={ref} className="relative bg-ivory-50 py-20 sm:py-32 overflow-hidden">
+    <section className="relative bg-ivory-50 pt-20 sm:pt-32 overflow-hidden">
       <JasmineVine className="absolute left-2 top-10 h-32 w-32 text-gold-500/15" />
       <JasmineVine className="absolute right-2 bottom-10 h-32 w-32 text-gold-500/15 rotate-180" />
 
       <div className="relative max-w-3xl mx-auto px-4 sm:px-6 text-center">
         {/* Framed closing portrait */}
-        <ScrollReveal>
+        {/* <ScrollReveal>
           <OrnateFrame className="max-w-xs mx-auto mb-12">
             <motion.div style={{ scale, y }} className="overflow-hidden rounded-sm">
               <img
@@ -28,11 +22,11 @@ export function Closing() {
               />
             </motion.div>
           </OrnateFrame>
-        </ScrollReveal>
+        </ScrollReveal> */}
 
-        <ScrollReveal delay={0.2}>
+        {/* <ScrollReveal delay={0.2}>
           <TempleArch className="h-10 w-40 text-gold-600/50 mx-auto mb-8" />
-        </ScrollReveal>
+        </ScrollReveal> */}
 
         <ScrollReveal delay={0.3}>
           <p className="font-sans text-xs tracking-luxe text-gold-700 uppercase mb-4">
@@ -64,19 +58,19 @@ export function Closing() {
 
         <ScrollReveal delay={0.8}>
           <p className="font-tamil text-xl sm:text-2xl text-gold-700 mb-4">
-            நன்றி
+            రెండు ఆత్మల సమ్మేళనం
           </p>
         </ScrollReveal>
 
-        <ScrollReveal delay={0.9}>
+        {/* <ScrollReveal delay={0.9}>
           <p className="font-serif text-base sm:text-lg text-maroon-700/80 italic max-w-xl mx-auto leading-relaxed">
             "Thank you for being part of our story. Your blessings and presence
             will make our wedding day truly unforgettable. We look forward to
             celebrating with you."
           </p>
-        </ScrollReveal>
+        </ScrollReveal> */}
 
-        <ScrollReveal delay={1}>
+        {/* <ScrollReveal delay={1}>
           <div className="mt-8 flex flex-col items-center gap-2">
             <p className="font-display text-sm tracking-wide-luxe text-gold-700 uppercase">
               {WEDDING.date}
@@ -85,12 +79,13 @@ export function Closing() {
               {WEDDING.venue}
             </p>
           </div>
-        </ScrollReveal>
+        </ScrollReveal> */}
 
-        <ScrollReveal delay={1.1}>
+        {/* <ScrollReveal delay={1.1}>
           <TempleArch className="h-10 w-40 text-gold-600/50 mx-auto mt-8 rotate-180" />
-        </ScrollReveal>
+        </ScrollReveal> */}
       </div>
+      <Kalyanam />
     </section>
   );
 }

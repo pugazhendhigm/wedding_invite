@@ -10,7 +10,7 @@ export function FamilyBlessings() {
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6">
         <ScrollReveal className="text-center mb-12 sm:mb-16">
-          <TempleArch className="h-8 w-32 text-gold-600/50 mx-auto mb-4" />
+          {/* <TempleArch className="h-8 w-32 text-gold-600/50 mx-auto mb-4" /> */}
           <p className="font-sans text-xs tracking-luxe text-gold-700 uppercase mb-3">
             With Blessings From
           </p>
@@ -18,9 +18,9 @@ export function FamilyBlessings() {
             Our Families
           </h2>
           <OrnamentalDivider className="my-6" />
-          <p className="font-tamil text-lg sm:text-xl text-gold-700">
+          {/* <p className="font-tamil text-lg sm:text-xl text-gold-700">
             குடும்ப ஆசீர்வாதம்
-          </p>
+          </p> */}
         </ScrollReveal>
 
         <div className="space-y-6">
@@ -37,9 +37,9 @@ export function FamilyBlessings() {
                   <div className="space-y-1 font-display text-lg text-maroon-800 sm:text-xl">
                     {blessing.names.map((name) => <p key={name}>{name}</p>)}
                   </div>
-                  <p className="font-tamil text-sm text-gold-600 mt-1">
+                  {/* <p className="font-tamil text-sm text-gold-600 mt-1">
                     {blessing.tamil}
-                  </p>
+                  </p> */}
                 </div>
               </div>
             </ScrollReveal>
@@ -48,9 +48,7 @@ export function FamilyBlessings() {
 
         <ScrollReveal delay={0.5} className="text-center mt-12">
           <p className="font-serif text-base sm:text-lg text-maroon-700 italic max-w-2xl mx-auto leading-relaxed">
-            "We seek the blessings of our elders, the love of our family, and the
-            presence of our friends as we embark on this sacred journey of
-            togetherness."
+            " ஶதமானம் பவதி சதாயுஃ புருஷஃ ஶதேந்திரிய ஆயுஷ்யேவேந்த்ரியேஃ ப்ரதிதிஷ்டதி "
           </p>
         </ScrollReveal>
       </div>

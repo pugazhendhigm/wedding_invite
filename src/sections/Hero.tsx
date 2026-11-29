@@ -35,9 +35,15 @@ export function Hero() {
           className="absolute inset-0 z-20"
         >
           <img
+<<<<<<< Updated upstream
             src={IMAGES.coupleStory}
             alt={`${WEDDING.groom} and ${WEDDING.bride}`}
             className="h-full w-full object-contain object-center"
+=======
+            src={gopuram}
+            alt="Temple gopuram"
+            className="h-full w-full object-cover object-center sm:object-contain"
+>>>>>>> Stashed changes
           />
         </motion.div>
 
@@ -110,7 +116,7 @@ export function Hero() {
         {/* Bottom scroll indicator */}
         <motion.div
           style={{ opacity: scrollCueOpacity }}
-          className="absolute bottom-8 left-0 right-0 flex flex-col items-center gap-2 z-10"
+          className="absolute bottom-8 left-0 right-0 hidden flex-col items-center gap-2 z-10 sm:flex"
         >
           <p className="font-sans text-[10px] tracking-luxe text-ivory-200/60 uppercase">
             Scroll to begin

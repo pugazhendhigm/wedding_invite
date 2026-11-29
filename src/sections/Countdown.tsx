@@ -48,12 +48,12 @@ export function Countdown() {
             Counting Down
           </p>
           <h2 className="font-display text-3xl sm:text-5xl text-ivory-50 mb-4">
-            The Sacred Moment Awaits
+            Towards our Muhurtham
           </h2>
           <OrnamentalDivider className="my-6" />
-          <p className="font-tamil text-lg sm:text-xl text-gold-400 mb-12">
+          {/* <p className="font-tamil text-lg sm:text-xl text-gold-400 mb-12">
             திருமண நாள் வருகிறது
-          </p>
+          </p> */}
         </ScrollReveal>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">

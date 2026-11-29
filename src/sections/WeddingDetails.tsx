@@ -1,44 +1,60 @@
 import { ScrollReveal } from '@/components/ScrollReveal';
-import { OrnamentalDivider, TempleArch } from '@/components/Ornaments';
-import { IMAGES, WEDDING } from '@/data/images';
+import { OrnamentalDivider } from '@/components/Ornaments';
+import { WEDDING } from '@/data/images';
 import { Calendar, Clock, MapPin } from 'lucide-react';
+import weddingDetails from '@/data/weddingDetails.png';
+import namam from '@/data/perumal.png';
+import logo from '@/data/logo.png';
 
 export function WeddingDetails() {
   return (
-    <section className="relative w-full aspect-[2/3] overflow-hidden bg-maroon-950">
-      <img
-        src={IMAGES.weddingDetails}
-        srcSet="https://framerusercontent.com/images/iciTJeQ6Cx2u0gNdZeuKHPf1I.webp?scale-down-to=1024&width=2048&height=3072 682w, https://framerusercontent.com/images/iciTJeQ6Cx2u0gNdZeuKHPf1I.webp?scale-down-to=2048&width=2048&height=3072 1365w, https://framerusercontent.com/images/iciTJeQ6Cx2u0gNdZeuKHPf1I.webp?width=2048&height=3072 2048w"
-        sizes="100vw"
-        alt="Wedding ceremony portrait"
-        className="absolute inset-0 h-full w-full object-cover object-center"
-        loading="lazy"
-      />
-      <div className="relative z-10 h-full">
-        <ScrollReveal className="absolute inset-x-[17%] top-[19%] bottom-[14%] flex flex-col justify-center text-center sm:inset-x-[18%] sm:top-[21%] sm:bottom-[17%] lg:inset-x-[20%] lg:top-[23%] lg:bottom-[20%]">
+    <section className="relative min-h-[100svh] w-full overflow-hidden bg-maroon-950">
+      <div className="absolute inset-0">
+        <img
+          src={weddingDetails}
+          alt="Wedding ceremony portrait"
+          className="h-full w-full object-cover object-center"
+          loading="lazy"
+        />
+      </div>
+      <div className="relative z-10 flex min-h-[100svh] items-center justify-center px-4 py-8 sm:px-8 sm:py-12">
+        <ScrollReveal className="w-full max-w-xl text-center">
           <img
-        src="https://framerusercontent.com/images/7Jc7F5U6LjAzdX4ypVkjja74nO8.webp?scale-down-to=512&width=2500&height=2500"
-        alt="Ganesha"
-        className="mx-auto mb-4 w-10 sm:mb-6 sm:w-12 lg:mb-8 lg:w-16"
-        loading="lazy"
-      />
-          <TempleArch className="mx-auto mb-4 h-5 w-20 text-gold-700/80 sm:mb-5 sm:h-7 sm:w-28 lg:mb-6 lg:h-8 lg:w-32" />
-          <p className="mb-3 font-sans text-[8px] uppercase tracking-luxe text-maroon-800 sm:mb-4 sm:text-[9px] lg:mb-5 lg:text-[10px]">
+            src={namam}
+            alt="Namam"
+            className="mx-auto mb-3 w-24 sm:mb-5 sm:w-28 md:w-32 lg:w-36"
+            loading="lazy"
+          />
+          {/* <TempleArch className="mx-auto mb-2 h-5 w-20 text-gold-700/80 sm:mb-4 sm:h-7 sm:w-28" /> */}
+          {/* <p className="mb-2 font-sans text-[9px] uppercase tracking-[0.2em] text-maroon-800 sm:mb-3 sm:text-xs sm:tracking-luxe">
             The Wedding Ceremony
-          </p>
-          <h2 className="font-display text-2xl text-maroon-900 sm:text-3xl md:text-4xl lg:text-5xl">Muhurtham</h2>
-          <OrnamentalDivider className="my-4 sm:my-6 lg:my-8" />
+          </p> */}
+          <h2 className="mt-4 font-display text-3xl text-maroon-900 sm:mt-6 sm:text-4xl md:text-5xl">
+            சுபமுகூர்த்தம்
+          </h2>
+          <div className="relative mt-6 mb-8 flex items-center justify-center sm:mt-8 sm:mb-10">
+            <OrnamentalDivider className="w-full" />
+            <img
+              src={logo}
+              alt="Karthi and Varuna wedding logo"
+              className="absolute left-1/2 top-1/2 w-16 -translate-x-1/2 -translate-y-1/2 bg-[#f8edda] sm:w-20"
+              loading="lazy"
+            />
+          </div>
 
-          <div className="space-y-4 py-2 text-maroon-900 sm:space-y-6 sm:py-3 lg:space-y-8 lg:py-4">
-            <Detail icon={<Calendar className="h-3 w-3 sm:h-4 sm:w-4" />} label="The Date">
+          <div className="space-y-4 py-1 text-maroon-900 sm:space-y-6 sm:py-2">
+            <Detail icon={<Calendar className="h-5 w-5" />}>
               {WEDDING.date}
             </Detail>
-            <Detail icon={<Clock className="h-3 w-3 sm:h-4 sm:w-4" />} label="The Time">
+            <Detail icon={<Clock className="h-5 w-5" />}>
               {WEDDING.time}
             </Detail>
-            <Detail icon={<MapPin className="h-3 w-3 sm:h-4 sm:w-4" />} label="The Venue">
-              {WEDDING.venue}
-              <span className="mt-1 block font-serif text-[10px] text-maroon-800/80 sm:mt-2 sm:text-xs lg:text-sm">{WEDDING.venueAddress}</span>
+            <Detail icon={<MapPin className="h-5 w-5" />}>
+              <span className="block">Varadharaja Perumal</span>
+              <span className="block">Temple</span>
+              <span className="mt-1 block font-serif text-xs text-maroon-800/80 sm:mt-2 sm:text-sm">
+                {WEDDING.venueAddress}
+              </span>
             </Detail>
           </div>
         </ScrollReveal>
@@ -47,14 +63,13 @@ export function WeddingDetails() {
   );
 }
 
-function Detail({ icon, label, children }: { icon: React.ReactNode; label: string; children: React.ReactNode }) {
+function Detail({ icon, children }: { icon: React.ReactNode; children: React.ReactNode }) {
   return (
-    <div>
-      <div className="mb-1 flex items-center justify-center gap-2 text-gold-700">
-        {icon}
-        <p className="font-sans text-[8px] uppercase tracking-luxe sm:text-[9px] lg:text-[10px]">{label}</p>
-      </div>
-      <p className="font-display text-lg leading-snug text-maroon-900 sm:text-xl md:text-2xl lg:text-3xl">{children}</p>
+    <div className="flex flex-col items-center justify-center gap-1.5 sm:gap-2">
+      <span className="text-gold-700">{icon}</span>
+      <p className="font-display text-xl leading-snug text-maroon-900 sm:text-2xl md:text-3xl">
+        {children}
+      </p>
     </div>
   );
 }
