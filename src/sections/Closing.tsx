@@ -58,7 +58,7 @@ export function Closing() {
 
         <ScrollReveal delay={0.8}>
           <p className="font-tamil text-xl sm:text-2xl text-gold-700 mb-4">
-            రెండు ఆత్మల సమ్మేళనం
+            రెండు హృదయాల సమ్మేళనం
           </p>
         </ScrollReveal>
 
