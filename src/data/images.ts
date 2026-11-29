@@ -41,8 +41,8 @@ export const BLESSINGS = [
   {
     relation: 'Parents of the Groom',
     names: [
-      'Sankaranarayanan & Hemamalini Sankaranarayanan',
       'Hariharan & Chandrika Hariharan',
+      'Sankaranarayanan & Hemamalini Sankaranarayanan',
     ],
   },
   {
