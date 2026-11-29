@@ -35,15 +35,9 @@ export function Hero() {
           className="absolute inset-0 z-20"
         >
           <img
-<<<<<<< Updated upstream
             src={IMAGES.coupleStory}
             alt={`${WEDDING.groom} and ${WEDDING.bride}`}
             className="h-full w-full object-contain object-center"
-=======
-            src={gopuram}
-            alt="Temple gopuram"
-            className="h-full w-full object-cover object-center sm:object-contain"
->>>>>>> Stashed changes
           />
         </motion.div>
 
