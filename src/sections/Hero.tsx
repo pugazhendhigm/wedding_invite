@@ -66,7 +66,7 @@ export function Hero() {
           transition={{ duration: 1.5, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
         >
           <p className="font-display text-xs sm:text-sm tracking-luxe text-ivory-200/90 text-center mb-4 uppercase">
-            Together with their families
+            Together with our families
           </p>
           </motion.div>
 
