@@ -1,8 +1,8 @@
 import { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
 import { IMAGES, WEDDING } from '@/data/images';
 import { TempleArch, MangoLeafChain } from '@/components/Ornaments';
-import gopuram from '@/data/gopuram9.png';
+import gopuram from '@/data/gopuram.png';
 
 export function Hero() {
   const ref = useRef<HTMLDivElement>(null);
@@ -13,7 +13,12 @@ export function Hero() {
   // Let the portrait settle into the final hero frame. It must not move out of
   // view before this section releases, otherwise the base layer reads as an
   // empty gap before the following section.
-  const storyY = useTransform(scrollYProgress, [0, 1], ['115%', '0%']);
+  const rawStoryY = useTransform(scrollYProgress, [0, 1], ['115%', '0%']);
+  const storyY = useSpring(rawStoryY, {
+    stiffness: 70,
+    damping: 24,
+    mass: 0.6,
+  });
   const storyScale = useTransform(scrollYProgress, [0, 1], [1.3, 1.3]);
   const scrollCueOpacity = useTransform(scrollYProgress, [0, 0.18, 0.32], [1, 1, 0]);
 
@@ -33,7 +38,7 @@ export function Hero() {
         {/* The second half of the hero becomes a slow, full-screen story portrait. */}
         <motion.div
           style={{ y: storyY, scale: storyScale }}
-          className="absolute inset-0 z-20"
+          className="absolute inset-0 z-20 will-change-transform"
         >
           <img
             src={gopuram}
