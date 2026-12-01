@@ -8,7 +8,7 @@ export function Kalyanam() {
     target: imageRef,
     offset: ['start end', 'end start'],
   });
-  const rawImageY = useTransform(scrollYProgress, [0, 1], ['-8%', '8%']);
+  const rawImageY = useTransform(scrollYProgress, [0, 1], ['8%', '0%']);
   const imageY = useSpring(rawImageY, {
     stiffness: 70,
     damping: 24,
@@ -16,16 +16,16 @@ export function Kalyanam() {
   });
 
   return (
-    <section className="w-full overflow-hidden bg-white">
+    <section className="mt-8 w-full overflow-hidden bg-white sm:mt-12">
       <div
         ref={imageRef}
-        className="mx-auto aspect-[1248/863] w-full overflow-hidden bg-white"
+        className="aspect-[1248/863] w-full overflow-hidden bg-white"
       >
         <motion.img
           src={kalyanam}
           alt="Kalyanam wedding illustration"
           style={{ y: imageY }}
-          className="h-full w-full object-contain"
+          className="block h-full w-full object-contain"
           loading="lazy"
         />
       </div>
