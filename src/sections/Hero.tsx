@@ -2,7 +2,7 @@ import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { IMAGES, WEDDING } from '@/data/images';
 import { TempleArch, MangoLeafChain } from '@/components/Ornaments';
-import gopuram from '@/data/gopuram7.png';
+import gopuram from '@/data/gopuram9.png';
 
 export function Hero() {
   const ref = useRef<HTMLDivElement>(null);
