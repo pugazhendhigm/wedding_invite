@@ -95,24 +95,24 @@ export function VenueRSVP() {
                   {WEDDING.rsvpDeadline}
                 </p>
 
-                <div className="grid gap-3 sm:grid-cols-2">
+                <div className="grid gap-3">
                   <a
-                    href={WEDDING.groomWhatsappUrl}
+                    href="https://wa.me/919840062577"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group flex items-center justify-center gap-2 w-full bg-gold-600 hover:bg-gold-500 text-ivory-50 font-sans text-xs tracking-wide-luxe uppercase px-4 py-4 rounded-sm transition-all duration-300"
                   >
                     <MessageCircle className="h-4 w-4 shrink-0" />
-                    Karthi - மணமகன்
+                    K R Hariharan
                   </a>
                   <a
-                    href={WEDDING.brideWhatsappUrl}
+                    href="https://wa.me/918056138201"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group flex items-center justify-center gap-2 w-full bg-maroon-800 hover:bg-maroon-700 text-ivory-50 font-sans text-xs tracking-wide-luxe uppercase px-4 py-4 rounded-sm transition-all duration-300"
                   >
                     <MessageCircle className="h-4 w-4 shrink-0" />
-                    Varuna - వధువు
+                    N Sankaranarayanan
                   </a>
                 </div>
               </div>
