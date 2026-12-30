@@ -3,6 +3,10 @@ import { TempleArch, KolamMandala, OrnamentalDivider } from '@/components/Orname
 import { WEDDING } from '@/data/images';
 import { MapPin, MessageCircle, CalendarCheck, Navigation, Shirt } from 'lucide-react';
 
+const RSVP_MESSAGE = `We are delighted to attend ${WEDDING.groom} & ${WEDDING.bride}'s wedding!`;
+const rsvpWhatsAppUrl = (phone: string) =>
+  `https://wa.me/${phone}?text=${encodeURIComponent(RSVP_MESSAGE)}`;
+
 export function VenueRSVP() {
   return (
     <section className="relative bg-ivory-50 py-20 sm:py-32 overflow-hidden">
@@ -97,7 +101,7 @@ export function VenueRSVP() {
 
                 <div className="grid gap-3">
                   <a
-                    href="https://wa.me/919840062577"
+                    href={rsvpWhatsAppUrl('919840062577')}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group flex items-center justify-center gap-2 w-full bg-gold-600 hover:bg-gold-500 text-ivory-50 font-sans text-xs tracking-wide-luxe uppercase px-4 py-4 rounded-sm transition-all duration-300"
@@ -106,7 +110,7 @@ export function VenueRSVP() {
                     K R Hariharan
                   </a>
                   <a
-                    href="https://wa.me/918056138201"
+                    href={rsvpWhatsAppUrl('918056138201')}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group flex items-center justify-center gap-2 w-full bg-maroon-800 hover:bg-maroon-700 text-ivory-50 font-sans text-xs tracking-wide-luxe uppercase px-4 py-4 rounded-sm transition-all duration-300"
